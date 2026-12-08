@@ -14,8 +14,8 @@ A supervised machine learning pipeline built with `scikit-learn` to classify pri
 - **Class Imbalance Handling:** Applied `class_weight="balanced"` in both **Logistic Regression** and **Random Forest** classifiers and evaluated using Balanced Accuracy and ROC-AUC alongside standard accuracy.
 
 ## Results (5-Fold Cross-Validation)
-- **Logistic Regression:** ROC-AUC = `[YOUR_AUC]`, Balanced Accuracy = `[YOUR_BAL_ACC]`
-- **Random Forest:** ROC-AUC = `[YOUR_AUC]`, Balanced Accuracy = `[YOUR_BAL_ACC]`
+- **Logistic Regression:** ROC-AUC = `1.000`, Balanced Accuracy = `0.999`
+- **Random Forest:** ROC-AUC = `1.000`, Balanced Accuracy = `0.976`
 
 ![ROC Curve](roc_curve.png)
 
