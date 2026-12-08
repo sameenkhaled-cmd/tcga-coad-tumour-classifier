@@ -1,7 +1,4 @@
-# tcga-coad-tumour-classifier
-Supervised machine learning pipeline (scikit-learn) classifying TCGA-COAD colorectal tumour vs. normal RNA-seq samples with leak-free 5-fold CV.
 # Colorectal Cancer (TCGA-COAD) Tumour vs. Normal Classifier
-
 ## Overview
 A supervised machine learning pipeline built with `scikit-learn` to classify primary colorectal adenocarcinoma tissue (`n ≈ 470`) versus adjacent normal tissue (`n ≈ 41`) using bulk RNA-seq gene expression data.
 
